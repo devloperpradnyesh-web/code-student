@@ -1,0 +1,78 @@
+[debug] [2026-11-30T07:49:29.275Z] ----------------------------------------------------------------------
+[debug] [2026-11-30T07:49:29.307Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Mista\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-11-30T07:49:29.308Z] CLI Version:   15.37.0
+[debug] [2026-11-30T07:49:29.309Z] Platform:      win32
+[debug] [2026-11-30T07:49:29.310Z] Node Version:  v20.20.1
+[debug] [2026-11-30T07:49:29.311Z] Detected Agent: unknown
+[debug] [2026-11-30T07:49:29.312Z] Time:          Mon Nov 30 2026 13:19:29 GMT+0530 (India Standard Time)
+[debug] [2026-11-30T07:49:29.313Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Mista\OneDrive\Desktop\code student
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-11-30T07:50:17.833Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-11-30T07:50:17.836Z] > authorizing via signed-in user (mistaripradnyesh@gmail.com)
+[debug] [2026-11-30T07:50:17.852Z] Checked if tokens are valid: true, expires at: 1796027049764
+[debug] [2026-11-30T07:50:17.853Z] Checked if tokens are valid: true, expires at: 1796027049764
+[debug] [2026-11-30T07:50:17.868Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/code-student [none]
+[debug] [2026-11-30T07:50:19.008Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/code-student 200
+[debug] [2026-11-30T07:50:19.009Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/code-student {"projectId":"code-student","projectNumber":"238628561763","displayName":"code student","name":"projects/code-student","resources":{"hostingSite":"code-student","realtimeDatabaseInstance":"code-student-default-rtdb"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_245e3774-79fa-4540-b9f4-95b158c15c59"}
+[info] i  Using project code-student (code student) . 
+[info] 
+=== Hosting Setup
+[debug] [2026-11-30T07:50:19.136Z] Checked if tokens are valid: true, expires at: 1796027049764
+[debug] [2026-11-30T07:50:19.137Z] Checked if tokens are valid: true, expires at: 1796027049764
+[debug] [2026-11-30T07:50:19.138Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/code-student [none]
+[debug] [2026-11-30T07:50:20.215Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/code-student 200
+[debug] [2026-11-30T07:50:20.216Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/code-student {"projectId":"code-student","projectNumber":"238628561763","displayName":"code student","name":"projects/code-student","resources":{"hostingSite":"code-student","realtimeDatabaseInstance":"code-student-default-rtdb"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_245e3774-79fa-4540-b9f4-95b158c15c59"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Didn't detect a .git folder. Assuming C:\Users\Mista\OneDrive\Desktop\code student is the project root. 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=619573915&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-11-30T08:00:44.426Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2026-11-30T08:00:44.456Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2026-11-30T08:00:46.692Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2026-11-30T08:00:46.693Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2026-11-30T08:00:46.751Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2026-11-30T08:00:48.240Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2026-11-30T08:00:48.240Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"pradnyeshmistari57-commits","id":268405164,"node_id":"U_kgDOD_-JrA","avatar_url":"https://avatars.githubusercontent.com/u/268405164?v=4","gravatar_id":"","url":"https://api.github.com/users/pradnyeshmistari57-commits","html_url":"https://github.com/pradnyeshmistari57-commits","followers_url":"https://api.github.com/users/pradnyeshmistari57-commits/followers","following_url":"https://api.github.com/users/pradnyeshmistari57-commits/following{/other_user}","gists_url":"https://api.github.com/users/pradnyeshmistari57-commits/gists{/gist_id}","starred_url":"https://api.github.com/users/pradnyeshmistari57-commits/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/pradnyeshmistari57-commits/subscriptions","organizations_url":"https://api.github.com/users/pradnyeshmistari57-commits/orgs","repos_url":"https://api.github.com/users/pradnyeshmistari57-commits/repos","events_url":"https://api.github.com/users/pradnyeshmistari57-commits/events{/privacy}","received_events_url":"https://api.github.com/users/pradnyeshmistari57-commits/received_events","type":"User","user_view_type":"private","site_admin":false,"name":null,"company":null,"blog":"","location":null,"email":null,"hireable":null,"bio":null,"twitter_username":null,"notification_email":null,"public_repos":0,"public_gists":0,"followers":0,"following":0,"created_at":"2026-03-15T16:28:17Z","updated_at":"2026-04-16T16:20:45Z","private_gists":0,"total_private_repos":0,"owned_private_repos":0,"disk_usage":0,"collaborators":0,"two_factor_authentication":false,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] +  Success! Logged into GitHub as pradnyeshmistari57-commits 
+[info] 
+[debug] [2026-11-30T08:01:00.872Z] >>> [apiv2][query] GET https://api.github.com/repos/y/actions/secrets/public-key type=owner
+[debug] [2026-11-30T08:01:01.379Z] <<< [apiv2][status] GET https://api.github.com/repos/y/actions/secrets/public-key 404
+[debug] [2026-11-30T08:01:01.380Z] <<< [apiv2][body] GET https://api.github.com/repos/y/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
